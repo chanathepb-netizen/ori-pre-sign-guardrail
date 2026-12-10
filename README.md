@@ -12,7 +12,7 @@ npx skills add chanathepb-netizen/ori-pre-sign-guardrail
 pi install git:github.com/chanathepb-netizen/ori-pre-sign-guardrail
 ```
 
-Or connect via **Remote Streamable HTTP MCP** (`OpenCode`, `Antigravity`, `Claude Desktop`, `Cursor`, `Pi` via `pi-mcp-adapter`):
+Or connect via **Remote Streamable HTTP MCP** (`Amp Code` auto-loads bundled [`mcp.json`](./mcp.json), `fx.sh`, `OpenCode`, `Antigravity`, `Claude Desktop`, `Cursor`, `Pi` via `pi-mcp-adapter`):
 ```bash
 # OpenCode (opencode.ai)
 opencode mcp add ori-sovereign --url https://ori-sovereign-portal.chanathep-b.workers.dev/mcp
